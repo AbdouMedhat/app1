@@ -1,0 +1,24 @@
+
+.leyar
+{
+    background-color: #1aba9fd7;
+    transform:translateX(-150%);
+    transition: 1S;
+    -webkit-transition: 1S;
+    -moz-transition: 1S;
+    -ms-transition: 1S;
+    -o-transition: 1S;
+    -webkit-transform:translateX(-150%);
+    -moz-transform:translateX(-150%);
+    -ms-transform:translateX(-150%);
+    -o-transform:translateX(-150%);
+}
+
+.demo:hover.leyar
+{
+    transform:translateX(0);
+    -webkit-transform:translateX(0);
+    -moz-transform:translateX(0);
+    -ms-transform:translateX(0);
+    -o-transform:translateX(0);
+}
